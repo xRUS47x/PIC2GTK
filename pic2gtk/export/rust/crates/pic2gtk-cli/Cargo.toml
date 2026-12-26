@@ -1,0 +1,8 @@
+[package]
+name = "pic2gtk-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pic2gtk-ir = { path = "../pic2gtk-ir" }

@@ -1,0 +1,17 @@
+.alpha-main{grid-template-columns:320px minmax(0,1fr)}
+#alphaImageBox{overflow:auto;max-height:70vh;min-height:110px;background:var(--canvas);border:1px solid var(--border);border-radius:6px;position:relative}
+#alphaCanvas{cursor:crosshair;image-rendering:pixelated;display:block;max-width:none;touch-action:manipulation}
+#alphaCanvas[hidden]{display:none}
+#alphaEmpty{padding:10px}
+#alphaStep{font-size:13px;font-weight:600;color:var(--accent)}
+#alphaStatus.error{color:var(--danger)}
+.alpha-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.alpha-result{background:var(--raised);border:1px solid var(--border);border-radius:7px;padding:12px}
+.alpha-result h3{margin:0 0 7px;font-size:13px}
+.alpha-value{font-size:16px;overflow-wrap:anywhere;font-weight:650;font-variant-numeric:tabular-nums}
+.alpha-swatches{display:flex;gap:4px;margin:10px 0}
+.alpha-swatch{display:inline-block;width:28px;height:24px;border:1px solid var(--border);vertical-align:middle;border-radius:4px}
+.alpha-row{display:flex;align-items:center;gap:9px;justify-content:space-between;border-top:1px solid var(--border);padding:9px 0;flex-wrap:wrap;font-size:12px}
+.alpha-row span{font-variant-numeric:tabular-nums}
+.alpha-warn{color:var(--danger)}
+@media(max-width:720px){.alpha-main{grid-template-columns:1fr}}

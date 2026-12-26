@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = ["crates/pic2gtk-ir", "crates/pic2gtk-cli"]
+
+[workspace.package]
+version = "0.9.0-f7.7.1"
+edition = "2021"
+license = "MIT"

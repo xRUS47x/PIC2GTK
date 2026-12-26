@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PIC2GTK · Transparency Analysis</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/alpha.css"><script src="/alpha-fit.js" defer></script><script src="/alpha.js" defer></script></head>
+<body><header><div class="brand"><h1>PIC2GTK</h1></div><div class="headright"><a href="/alpha" class="button">Automatic Measurement</a><a href="/" class="button">PNG Reconstruction</a><button type="button" class="quiet" id="alphaTheme">Light / Dark</button></div></header>
+<main class="alpha-main">
+  <aside>
+    <section class="panel"><h2>Screenshot</h2><label class="drop" id="alphaDrop"><strong>Your Image</strong><span>Select, drop or paste a PNG, WebP or JPEG</span><input id="alphaFile" type="file" accept="image/png,image/webp,image/jpeg,image/bmp"><small id="alphaInfo">Max. 32 MiB / 24 million pixels</small></label>
+    <p class="hint">Lossless PNG recommended. Original dimensions are preserved. The image never leaves the browser.</p></section>
+    <section class="panel"><h2>Measurement</h2><label>Visual component<select id="alphaComponent"><option value="fill">Fill / background</option><option value="border">Border (optional)</option></select></label>
+    <label>Sample size<select id="alphaPatch"><option value="0">1 × 1 pixel (e.g. border)</option><option value="2" selected>5 × 5 pixels (median)</option><option value="5">11 × 11 pixels (median)</option></select></label>
+    <p id="alphaStep">First click an uncovered background, then the same original background color under the overlay.</p>
+    <p class="hint">Use at least two backgrounds, ideally black, white and saturated color patches. Select 1 × 1 pixel for borders. Avoid edges and icons when measuring fills.</p>
+    <div class="buttons"><button id="alphaUndo" type="button">Undo last step</button><button id="alphaReset" type="button">Clear measurements</button></div></section>
+    <section class="panel"><h2>CSS Output</h2><label>CSS selector<textarea id="alphaSelector" rows="2" maxlength="512" spellcheck="false" placeholder="CSS-Node">CSS-Node</textarea></label><label>Border width (px)<input id="alphaBorderWidth" type="number" min="1" max="16" value="1"></label><textarea id="alphaCss" rows="6" readonly spellcheck="false" placeholder="Available after successful measurement"></textarea><div class="buttons"><button id="alphaCopy" type="button" disabled>Copy</button><button id="alphaDownload" type="button" disabled>Save CSS</button></div><p class="hint">Analytically estimated CSS for a constant layer, not a native GTK quality guarantee. An existing theme node may require resets.</p></section>
+  </aside>
+  <div class="workspace">
+    <section class="panel"><div class="sectionhead"><h2>Measurement Image</h2><label class="zoom">Zoom <select id="alphaZoom"><option value="fit">Fit</option><option value="1">100 %</option><option value="2">200 %</option><option value="4">400 %</option></select></label></div><div id="alphaImageBox" tabindex="0" aria-label="Measurement Image"><canvas id="alphaCanvas" hidden></canvas><p class="hint" id="alphaEmpty">Load a screenshot with visible, recurring background colors.</p></div><p id="alphaStatus" role="status" aria-live="polite" class="hint"></p></section>
+    <section class="panel"><h2>Result</h2><div id="alphaResults" class="alpha-results"></div><p class="hint">The analysis fits a single RGBA value to all selected pairs. Compression, color management, incorrect matching or varying opacity can cause deviations. Without different known backgrounds, color and alpha cannot be determined uniquely.</p></section>
+    <section class="panel"><h2>Measurement Pairs</h2><div id="alphaPairs"></div></section>
+  </div>
+</main></body></html>

@@ -1,0 +1,8 @@
+[package]
+name = "pic2gtk-ir"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+[lib]
+name = "pic2gtk_ir"
+path = "src/lib.rs"
