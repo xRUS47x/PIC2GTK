@@ -1,0 +1,8 @@
+[project]
+name = "pic2gtk"
+version = "1.0.0rc6.post15"
+description = "Local persistent structural inverse graphics with native GTK validation"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "Pillow>=9"]
