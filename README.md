@@ -8,13 +8,30 @@ external AI or network service for reconstruction.
 
 ## Project status
 
-Experimental release candidate (RC6-P11 EN.3). This project is provided as a technical
+Experimental release candidate. This project is provided as a technical
 foundation for further development. It is not a stable release and no regular
 maintenance or support is promised.
 
 This source distribution contains no bundled image datasets, learned memory,
 job databases, machine profiles or historical development records. Local data
 starts empty.
+
+## AI-Assisted Development
+
+PIC2GTK was developed entirely through AI-assisted coding
+(commonly referred to as "vibe coding"), under human direction.
+
+The project concept, functional requirements, architectural decisions,
+testing, evaluation and iterative improvements were guided by the
+project maintainer.
+
+Although the application has undergone extensive testing and validation,
+the code may contain errors, limitations or unrecognized issues.
+Independent review, further development and improvements are encouraged.
+
+The use of AI during development does not imply the use of AI during
+reconstruction. PIC2GTK operates locally using mathematical optimization
+and native GTK/Cairo rendering, without requiring external AI services.
 
 ## Getting started
 
